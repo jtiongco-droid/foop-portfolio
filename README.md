@@ -11,3 +11,4 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 * [BMI Check (Easy)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/BMI%20Check%20(Easy))
 * [Org Shirt Order (Med)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Org%20Shirt%20Order%20(Med))
 * [Samal Day Trip Budget (Hard)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
+------------------------------------
