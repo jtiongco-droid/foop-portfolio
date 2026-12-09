@@ -4,7 +4,6 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 ## My Programs
 ### -- Topic 1: Variables and I/O --
 * [HelloWorld.java](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Hello%20World)
----------------------------------------------------------------------------------
 * [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Variables%20and%20Data%20Types)
 * [Operators and Type Casting](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Operators%20and%20Type%20Casting)
 * [Format](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Format)
@@ -12,3 +11,5 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 * [BMI Check (Easy)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/BMI%20Check%20(Easy))
 * [Org Shirt Order (Med)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Org%20Shirt%20Order%20(Med))
 * [Samal Day Trip Budget (Hard)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
+
+### -- Topic 2: 02-Control-Structures --
