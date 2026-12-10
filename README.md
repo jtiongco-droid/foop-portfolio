@@ -5,12 +5,12 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 ### -- Topic 1: Variables and I/O --
 * [HelloWorld.java](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Hello%20World/Tiongco.java)
 * [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Variables%20and%20Data%20Types/Tiongco.java)
-* [Operators and Type Casting](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Operators%20and%20Type%20Casting)
-* [Format](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Format)
-* [User Input](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/User%20Input)
-* [BMI Check (Easy)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/BMI%20Check%20(Easy))
-* [Org Shirt Order (Med)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Org%20Shirt%20Order%20(Med))
-* [Samal Day Trip Budget (Hard)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
+* [Operators and Type Casting](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Operators%20and%20Type%20Casting/Tiongco.java)
+* [Format](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Format/Tiongco.java)
+* [User Input](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/User%20Input/Tiongco.java)
+* [BMI Check (Easy)](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/BMI%20Check%20(Easy)/Tiongco.java)
+* [Org Shirt Order (Med)](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Org%20Shirt%20Order%20(Med)/Tiongco.java)
+* [Samal Day Trip Budget (Hard)](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard)/Tiongco.java)
 ---
 ### -- Topic 2: Control Structures --
 * [1: Fix the Jeepney](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/1_%20Fix%20the%20Jeepney)
