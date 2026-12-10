@@ -3,7 +3,10 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 
 ## My Programs
 * [Topic 1: Variables and I/O](#---topic-1-variables-and-io---)
-* [Topic 2: Topic 2: Control Structures](#topic-2-control-structures)
+* [Topic 2: Topic 2: Control Structures](#---topic-2-control-structures---)
+* [Topic 3: Methods & Arrays]
+* [Topic 4: Classes & Objects]
+* [Topic 5: Inheritance & Polymorphism]
 
 ### -- Topic 1: Variables and I/O --
 * [Hello World](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Hello%20World/Tiongco.java)
