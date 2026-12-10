@@ -2,7 +2,7 @@
 > These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 
 ## My Programs:
-* [Topic 1: Variables and I/O](#---topic-1-variables-and-io---)
+* [Topic 1: Variables and I/O](#---topic-1-variables-and-io---) - [Reflection](#topic-1-variables-and-io)
 * [Topic 2: Control Structures](#---topic-2-control-structures---)
 * [Topic 3: Methods & Arrays](#---topic-3-methods--arrays---)
 * [Topic 4: Classes & Objects](#---topic-4-classes--objects---)
