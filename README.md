@@ -3,8 +3,8 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 
 ## My Programs
 ### -- Topic 1: Variables and I/O --
-* [HelloWorld.java](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Hello%20World)
-* [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Variables%20and%20Data%20Types)
+* [HelloWorld.java](01-Java-Basics/Hello%World/Tiongco.java)
+* [Variables and Data Types](01-Java-Basics/Variables%and%Data%Types/Tiongco.java)
 * [Operators and Type Casting](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Operators%20and%20Type%20Casting)
 * [Format](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Format)
 * [User Input](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/User%20Input)
