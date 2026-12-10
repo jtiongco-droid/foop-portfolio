@@ -38,11 +38,13 @@ Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was something fantastical.
-Now, programming for me is ...
+Before this strand, I thought programming was something fantastical. As I've only seen it in fiction while only dabbling in it once or twice in the past.
+Now, programming for me is something mathematical. It's the language for computers and technology alike. Allowing for it to come to life and achieve what it was set out to do.
 
 ### The program I'm proudest of
-...
+* School Coop Item
+- [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/Main.java)
+- [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/CoopItem.java)
 
 ### The program that almost made me give up
 ...
@@ -54,9 +56,9 @@ Now, programming for me is ...
 Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
 
 ### Topic 1: Java Basics
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](01-Java-Basics)
+- **What I learned:** How to print phrases/words and the difference of print, println (if you need to move to the next line), and printf (used for values through %). Not only that, but how to differentiate data types and declare variables properly (e.g. int time = distance / speed;). This was also the topic we were introduced to user input which helped us feel used to the concept immediately making it so we wouldn't need to learn it later on.
+- **What was hard, and what helped:** The hardest activity within this topic was definitely the last one "Samal Day Trip Budget (Hard)" as not only you needed to declare many different types of variables but also the code needed was lengthy itself.
+- **My best program here:** [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Variables%20and%20Data%20Types/Tiongco.java)
 
 ### Topic 2: Control Structures
 - **What I learned:** ...
