@@ -1,5 +1,5 @@
 # Joakin Matteo S. Tiongco: FOOP Portfolio
-> These are a collection of my Java programs and exercises during S.Y. 2026-2027. <
+> These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 
 ## My Programs:
 * [Topic 1: Variables and I/O](#---topic-1-variables-and-io---)
@@ -51,3 +51,5 @@
 - [Book](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/Book.java)
 ---
 ## Reflections
+### (Topic 1: Variables and I/O)
+- This was the start of my coding journey for S.Y. 2026-2027. At the start, we learned about how to print, declare variables, and calculate all within one file creating programs based on detailed instructions. While I didn't really struggle with much during this topic. There was one thing I struggled with a bit which was letting variables be calculations as sometimes I'd trip up which was which I needed to have. For me, what helped was taking one thing at a time and truly understanding the importance of each variable. My best program was BMI Check (Easy) as I understood most of what I needed to do with a quick pace.
