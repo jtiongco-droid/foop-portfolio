@@ -15,3 +15,18 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 ### -- Topic 2: Control Structures --
 * [1: Fix the Jeepney](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/1_%20Fix%20the%20Jeepney)
 * [2: Fill in the Blanks (Weekly Allowance)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/2_%20Fill%20in%20the%20Blanks%20(Weekly%20Allowance))
+* [3: Write Two Lines (Canteen Change)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/3_%20Write%20Two%20Lines%20(Canteen%20Change))
+* [4: Complete the (If Pass or Fail)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/4_%20Complete%20the%20(If%20Pass%20or%20Fail))
+* [5: Complete the Else-If (Fare Discount)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/5_%20Complete%20the%20Else-If%20(Fare%20Discount))
+* [Report Card Checker](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Report%20Card%20Checker)
+* [Library Fine Checker](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Library%20Fine%20Checker)
+* [Canteen Meal Order](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Canteen%20Meal%20Order)
+* [Daily Step Tracker](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Daily%20Step%20Tracker)
+* [Turon Sales Tracker](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Turon%20Sales%20Tracker)
+* [Savings Goal](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Savings%20Goal)
+* [E-Wallet Program](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/E-Wallet%20Program)
+* [Classroom Seat Plan](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Classroom%20Seat%20Plan)
+* [Condo Unit Numbers](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/Condo%20Unit%20Numbers)
+* [PE Workout Counter](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/PE%20Workout%20Counter)
+
+
