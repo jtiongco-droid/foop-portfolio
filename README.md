@@ -35,8 +35,8 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 ---
 ### -- Topic 4: Classes & Objects --
 * School Coop Item
-- [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/Main.java)
-- [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
+- [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/Main.java)
+- [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/CoopItem.java)
 ---
 ### -- Topic 5: Inheritance & Polymorphism
 * School Coop Item (Inheritance)
