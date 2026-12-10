@@ -7,7 +7,7 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 * [Topic 3: Methods & Arrays](#---topic-3-methods--arrays---)
 * [Topic 4: Classes & Objects](#---topic-4-classes--objects---)
 * [Topic 5: Inheritance & Polymorphism](#---topic-5-inheritance--polymorphism)
-
+---
 ### -- Topic 1: Variables and I/O --
 * [Hello World](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Hello%20World/Tiongco.java)
 * [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Variables%20and%20Data%20Types/Tiongco.java)
