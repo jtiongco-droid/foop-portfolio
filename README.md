@@ -1,5 +1,5 @@
 # Joakin Matteo S. Tiongco: FOOP Portfolio
-> These are a collection of my Java programs and exercises during S.Y. 2026-2027.
+> These are a collection of my Java programs and exercises during S.Y. 2026-2027. <
 
 ## My Programs:
 * [Topic 1: Variables and I/O](#---topic-1-variables-and-io---)
