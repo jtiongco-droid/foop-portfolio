@@ -13,3 +13,5 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 * [Samal Day Trip Budget (Hard)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/01-Java-Basics/Samal%20Day%20Trip%20Budget%20(Hard))
 ---
 ### -- Topic 2: Control Structures --
+* [1: Fix the Jeepney](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/1_%20Fix%20the%20Jeepney)
+* [2: Fill in the Blanks (Weekly Allowance)](https://github.com/jtiongco-droid/foop-portfolio/tree/main/02-Control-Structures/2_%20Fill%20in%20the%20Blanks%20(Weekly%20Allowance)
