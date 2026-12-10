@@ -1,8 +1,8 @@
 # Joakin Matteo S. Tiongco: FOOP Portfolio
 > These are a collection of my Java programs and exercises during S.Y. 2026-2027.
-School: Ateneo de Davao University Senior High School
-Course: Fundamentals of Object-Oriented Programming (Java)
-School Year: 2026-2027
+- School: Ateneo de Davao University Senior High School
+- Course: Fundamentals of Object-Oriented Programming (Java)
+- School Year: 2026-2027
 ---
 ## About Me
 Hi! I'm Joakin Matteo S. Tiongco. In two or three sentences, tell the reader who you are and what you hope to take in college.
