@@ -29,4 +29,17 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 * [Condo Unit Numbers](https://github.com/jtiongco-droid/foop-portfolio/blob/main/02-Control-Structures/Condo%20Unit%20Numbers/Tiongco.java)
 * [PE Workout Counter](https://github.com/jtiongco-droid/foop-portfolio/blob/main/02-Control-Structures/PE%20Workout%20Counter/Tiongco.java)
 
+### -- Topic 3: Methods & Arrays --
+* [Hands-On Activity](https://github.com/jtiongco-droid/foop-portfolio/blob/main/03-Methods-and-Arrays/Hands-On%20Activity/Tiongco.java)
+* [Grade Classificiation](https://github.com/jtiongco-droid/foop-portfolio/blob/main/03-Methods-and-Arrays/Grade%20Classificiation/Tiongco.java)
 
+### -- Topic 4: Classes & Objects --
+* [School Coop Item]
+* - [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/Main.java)
+* - [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/School%20Coop%20Item/CoopItem.java)
+
+### -- Topic 5: Inheritance & Polymorphism
+* [School Coop Item (Inheritance)]
+* - [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/CoopItem.java)
+  - [Uniform](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Uniform.java)
+  - [Book](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/School%20Coop%20Item%20(Inheritance)/Book.java)
