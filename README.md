@@ -1,6 +1,6 @@
-# [Your Full Name]: FOOP Portfolio
+# [Joakin Matteo S. Tiongco]: FOOP Portfolio
 
-> One short line about you. Example: Grade 12 Pre-CS learner who likes solving problems with Java.
+> Currently, A Grade-12 SHS Pre-CS Student With Worries And Ideas.
 
 **School:** Ateneo de Davao University Senior High School
 **Course:** Fundamentals of Object-Oriented Programming (Java)
@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[your first name]**. In two or three sentences, tell the reader who you are and what you hope to take in college.
+Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself with every chance. Although, I'm still deciding on which college course to take, I am already set on a few options that hopefully I'll be able to become.
 
 ---
 
@@ -38,7 +38,7 @@ Hi! I'm **[your first name]**. In two or three sentences, tell the reader who yo
 ## My Journey in Pre-CS
 
 ### Before and after
-Before this strand, I thought programming was ...
+Before this strand, I thought programming was something fantastical.
 Now, programming for me is ...
 
 ### The program I'm proudest of
