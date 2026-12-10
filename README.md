@@ -50,3 +50,4 @@ These are a collection of my Java programs and exercises during S.Y. 2026-2027.
 - [Uniform](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/Uniform.java)
 - [Book](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/Book.java)
 ---
+## Reflections
