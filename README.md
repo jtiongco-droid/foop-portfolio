@@ -42,7 +42,7 @@ Before this strand, I thought programming was something fantastical. As I've onl
 Now, programming for me is something mathematical. It's the language for computers and technology alike. Allowing for it to come to life and achieve what it was set out to do.
 
 ### The program I'm proudest of
-* School Coop Item
+**School Coop Item**
 - [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/Main.java)
 - [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/CoopItem.java)
 
