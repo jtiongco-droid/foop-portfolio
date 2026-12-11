@@ -85,9 +85,7 @@ and arrays (used as an shortcut to write values that need multiple values instea
 
 ### Did Pre-CS help me choose my college course?
 Am I more sure or less sure about taking CS or IT? Did I start thinking about another course? Why?
-...
-
-> There is no wrong answer here. Finding out that programming is not for you is just as useful as finding out it is.
+Honestly, I'm still undecided if I fully want to take CS or IT as my course for college because there were both good and bad things I understood from this quarter. Such as, just like math understanding what to do and finishing the code is extremely satisfying to the point where I definitely had fun working on it. But at the same time, it was also long and tedious for some parts while being difficult and frustrating in others. For courses, engineering be it electrical or civil also seemed interesting because they were in a similar vein of creation but with different materials but also were safe options in the long run. As well as, something like data engineering/science as it's a new up and coming course while being less bloated than something like CS or IT. But that's not to say Pre-CS was a mistake it helped me understand something my future is important and it's up to me what to do with it. Overall, I understand that AI is dangerous for a job market like this and that's why I need to take a long and hard think on what I want to do for my future but it might be tilting to something like Data Engineering or Computer Science.
 
 ### My advice to an incoming Grade 11 Pre-CS learner
-...
+Do what makes you happy but take time don't rush things. Youth is a something we never get to get back and that's why you have to enjoy it. Think long and hard on what you want to do, research and understand on the different courses available to us. As we all know at this point the job market is dangerous and instable for almost any job but if it's truly what makes you happy, you'll be able to put out 100% so go, go beyond. Life is precious and with it let's spend it doing what we love.
