@@ -2,9 +2,9 @@
 
 > Currently, A Grade-12 SHS Pre-CS Student With Worries And Ideas.
 
-**School:** Ateneo de Davao University Senior High School
-**Course:** Fundamentals of Object-Oriented Programming (Java)
-**School Year:** 2026-2027
+- **School:** Ateneo de Davao University Senior High School
+- **Course:** Fundamentals of Object-Oriented Programming (Java)
+- **School Year:** 2026-2027
 
 ---
 
@@ -75,9 +75,9 @@ and arrays (used as an shortcut to write values that need multiple values instea
 - **My best program here:** [Main](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/Main.java), [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/CoopItem.java)
 
 ### Topic 5: Inheritance
-- **What I learned:** ...
-- **What was hard, and what helped:** (name the exact activity)
-- **My best program here:** [link to the file](05-Inheritance)
+- **What I learned:** As the topic suggests we learned about inheritance which entailed things like problems with repeated code (things like public class student/teacher could potentially have some) to what exactly gets inherited (from a class to a subclass). It also introduced things like extends (which is the keyword for inheritance),  supers (which the subclass uses to refer to the parent class), and Overrides (a way for the subclass the supercede a method found in the parent class).
+- **What was hard, and what helped:** The hardest activity for me within this topic and the only activity was "School Coop Item (Inheritance)" which is like a modified of the School Coop VPL that was made for us to do before. It was difficult as we had to create three different files making sure that one was not a Main.java file as to teach us how to use inheritance well. What helped was reviewing the activity before it "School Coop Item" but also making sure that I was reviewing the PPT to understand how to complete this activity without a Main.java file.
+- **My best program here:** [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/CoopItem.java), [Uniform](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/Uniform.java), [Book](https://github.com/jtiongco-droid/foop-portfolio/blob/main/05-Inheritance/Book.java)
 
 ---
 
