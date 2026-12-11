@@ -53,8 +53,6 @@ Now, programming for me is something mathematical. It's the language for compute
 
 ## What I Learned in Each Topic
 
-Write one short reflection for every Topic tile in Hurtado, in the same order. Use the same three bullets each time.
-
 ### Topic 1: Java Basics
 - **What I learned:** How to print phrases/words and the difference of print, println (if you need to move to the next line), and printf (used for values through %). Not only that, but how to differentiate data types and declare variables properly (e.g. int time = distance / speed;). This was also the topic we were introduced to user input which helped us feel used to the concept immediately making it so we wouldn't need to learn it later on.
 - **What was hard, and what helped:** The hardest activity within this topic was definitely the last one "Samal Day Trip Budget (Hard)" as not only you needed to declare many different types of variables but also the code needed was lengthy itself. What helped was taking things one thing at a time not rushing things and understanding which variables needed which formats.
