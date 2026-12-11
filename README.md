@@ -1,4 +1,4 @@
-# [Joakin Matteo S. Tiongco]: FOOP Portfolio
+# Joakin Matteo S. Tiongco: FOOP Portfolio
 
 > Currently, A Grade-12 SHS Pre-CS Student With Worries And Ideas.
 
