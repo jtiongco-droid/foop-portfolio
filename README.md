@@ -47,7 +47,7 @@ Now, programming for me is something mathematical. It's the language for compute
 - [Coop Item](https://github.com/jtiongco-droid/foop-portfolio/blob/main/04-Classes-and-Objects/CoopItem.java)
 
 ### The program that almost made me give up
-[E-Wallet Program](https://github.com/jtiongco-droid/foop-portfolio/blob/main/02-Control-Structures/E-Wallet%20Program/Tiongco.java)
+- [E-Wallet Program](https://github.com/jtiongco-droid/foop-portfolio/blob/main/02-Control-Structures/E-Wallet%20Program/Tiongco.java)
 
 ---
 
