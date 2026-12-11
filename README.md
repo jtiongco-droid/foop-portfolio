@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself with every chance. Although, I'm still deciding on which college course to take, I am already set on a few options that hopefully I'll be able to become.
+Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself with every chance trying to look at the bright side at any situation as well as anyone. Although, I'm still deciding on which college course to take, I am already set on a few options that hopefully I'll be able to become.
 
 ---
 
