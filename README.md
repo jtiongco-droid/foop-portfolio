@@ -10,7 +10,7 @@
 
 ## About Me
 
-Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself with every chance trying to look at the bright side at any situation as well as anyone. Although, I'm still deciding on which college course to take, I am already set on a few options that hopefully I'll be able to become.
+Hi! I'm **[Joakin Matteo S. Tiongco]**. I am someone who wants to better himself with every chance while trying to look at the bright side at any situation as well as anyone. Although, I'm still deciding on which college course to take, I am already set on a few options that hopefully I'll be able to become.
 
 ---
 
@@ -70,7 +70,7 @@ and arrays (used as an shortcut to write values that need multiple values instea
 - **My best program here:** [Hands-On Activity](https://github.com/jtiongco-droid/foop-portfolio/blob/main/03-Methods-and-Arrays/Hands-On%20Activity/Tiongco.java)
 
 ### Topic 4: Classes and Objects
-- **What I learned:** ...
+- **What I learned:** This was the topic where we learned the main difference between procedural (all in main) and object-oriented (more models) style of coding.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](04-Classes-and-Objects)
 
