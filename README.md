@@ -57,11 +57,11 @@ Write one short reflection for every Topic tile in Hurtado, in the same order. U
 
 ### Topic 1: Java Basics
 - **What I learned:** How to print phrases/words and the difference of print, println (if you need to move to the next line), and printf (used for values through %). Not only that, but how to differentiate data types and declare variables properly (e.g. int time = distance / speed;). This was also the topic we were introduced to user input which helped us feel used to the concept immediately making it so we wouldn't need to learn it later on.
-- **What was hard, and what helped:** The hardest activity within this topic was definitely the last one "Samal Day Trip Budget (Hard)" as not only you needed to declare many different types of variables but also the code needed was lengthy itself.
+- **What was hard, and what helped:** The hardest activity within this topic was definitely the last one "Samal Day Trip Budget (Hard)" as not only you needed to declare many different types of variables but also the code needed was lengthy itself. What helped was taking things one thing at a time not rushing things and understanding which variables needed which formats.
 - **My best program here:** [Variables and Data Types](https://github.com/jtiongco-droid/foop-portfolio/blob/main/01-Java-Basics/Variables%20and%20Data%20Types/Tiongco.java)
 
 ### Topic 2: Control Structures
-- **What I learned:** ...
+- **What I learned:** At first, it was mostly the same as the last topic till around the 4th and 5th VPL's where we learned "if" conditions (This is where a specific condition must be met to do a specific action). We also learned how to use both and differentiate else (where if you don't need a specific condition after an "if") and else-if conditions (if you need one more specific condition). Furthermore, we were introduced to the switch case where you have multiple different case values and choose which one to execute based on an action.
 - **What was hard, and what helped:** (name the exact activity)
 - **My best program here:** [link to the file](02-Control-Structures)
 
